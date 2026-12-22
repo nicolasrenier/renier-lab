@@ -540,6 +540,49 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
   margin-bottom: 1.5rem;
 }
 
+/* A card with a recent release, and the release note inside it */
+.resource-card--new {
+  border-color: var(--border-accent);
+}
+
+.resource-release {
+  background: var(--accent-glow);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.resource-card .resource-release-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.6rem;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.resource-release-date {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.resource-release ul {
+  margin: 0 0 0.75rem 1.1rem;
+  line-height: 1.6;
+}
+
+.resource-release a {
+  color: var(--accent-light);
+  font-weight: 500;
+}
+
 .resource-link {
   display: inline-flex;
   align-items: center;
@@ -766,6 +809,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
 }
 
 .brief-tag--talk     { color: #7ec8d4; }
+.brief-tag--publication { color: #6fa3d9; }
 .brief-tag--preprint { color: #d98fa8; }
 .brief-tag--press    { color: #d9a441; }
 .brief-tag--note     { color: #a98ad4; }

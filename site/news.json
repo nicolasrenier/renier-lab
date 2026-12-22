@@ -13,6 +13,7 @@
     },
     "tag (brief only)": {
       "talk": "invited talks, conference presentations, seminars",
+      "publication": "a collaborative paper the lab contributed to, once published. A paper from the lab itself is an update.",
       "press": "mentions and interviews in news outlets, press releases",
       "preprint": "a preprint posted by the lab. Add it to publications.json too, with type \"preprint\".",
       "note": "short-form writing: editorials, commentaries, News & Views",
@@ -23,6 +24,33 @@
     "build": "python3 tools/build_news.py  — writes news.html (everything) and index.html (the latest few)."
   },
   "entries": [
+    {
+      "kind": "update",
+      "category": "resource",
+      "date": "2026-11",
+      "title": "ClearMap 3.1 released",
+      "body": "A new version of our open-source software for the analysis of cleared-tissue light-sheet data is available on <a href=\"https://github.com/ClearAnatomics/ClearMap\" target=\"_blank\" rel=\"noopener\">GitHub</a>. ClearMap 3.1 brings a redesigned interface and workspace with any number of channels, a colocalization analysis, a new pipeline for myelinated tracts (TractMap), landmark-based atlas registration, and faster vascular graph extraction. See the <a href=\"https://clearanatomics.github.io/ClearMapDocumentation/v3.1/index.html\" target=\"_blank\" rel=\"noopener\">documentation</a>.",
+      "image": "images/thumbs/news/clearmap-3-1.jpg",
+      "alt": "Vascular network reconstructed with ClearMap"
+    },
+    {
+      "kind": "brief",
+      "tag": "event",
+      "date": "2027-01",
+      "text": "Nicolas takes part in the <a href=\"https://www.grc.org/vascular-cell-biology-conference/2027/\" target=\"_blank\" rel=\"noopener\">Gordon Research Conference on Vascular Cell Biology</a> in Ventura, California, January 10&ndash;15, 2027."
+    },
+    {
+      "kind": "brief",
+      "tag": "publication",
+      "date": "2026-10",
+      "text": "Collaborative paper in Nature Communications, led by Angel Barco's lab in Alicante: <a href=\"https://doi.org/10.1038/s41467-026-79049-9\" target=\"_blank\" rel=\"noopener\">Aging alters the distribution, stability, and transcriptional signature of engram cells</a> (Fuentes-Ramos et al.)."
+    },
+    {
+      "kind": "brief",
+      "tag": "publication",
+      "date": "2026-09",
+      "text": "Collaborative paper in Current Biology, led by Robert Prevedel's lab at EMBL: <a href=\"https://doi.org/10.1016/j.cub.2026.09.011\" target=\"_blank\" rel=\"noopener\">Central infusion of prostaglandin E2 reveals a unified representation of sickness in the mouse insular cortex</a> (Kamm et al.)."
+    },
     {
       "kind": "update",
       "category": "publication",

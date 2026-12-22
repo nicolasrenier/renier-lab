@@ -27,7 +27,7 @@ entities work — and so a stray "<" will break the page. Everything else is
 escaped.
 
 Update categories: funding, publication, prize, resource, milestone.
-Brief tags: talk, press, preprint, note, event.
+Brief tags: talk, publication (collaborative papers), press, preprint, note, event.
 
 A preprint is announced here rather than as an update: it can still change
 through review, so it does not belong in the major news.
@@ -50,7 +50,7 @@ HOME_BRIEFS = 4
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-TAGS = {"talk": "Talk", "press": "Press", "preprint": "Preprint",
+TAGS = {"talk": "Talk", "publication": "Publication", "press": "Press", "preprint": "Preprint",
         "note": "Note", "event": "Event"}
 CATEGORIES = {"funding": "Funding", "publication": "Publication", "prize": "Prize",
               "resource": "Resource", "milestone": "Milestone"}
